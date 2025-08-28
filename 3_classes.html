@@ -1,0 +1,19 @@
+<script>
+    class Etudiant {
+        constructor(data1, data2) {
+            this.firstname = data1;
+            this.size = data2;
+        }
+
+        disBonjour() {
+            return "Bonjour! Je suis " + this.firstname;
+        }
+    }
+
+
+    const Etudiant1 = new Etudiant("Cédric", 178);
+    const Etudiant2 = new Etudiant("Maroua", 163);
+
+
+    console.log(Etudiant2.disBonjour());
+</script>
