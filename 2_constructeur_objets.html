@@ -1,0 +1,18 @@
+<script>
+function Etudiant (data1, data2) {
+    this.firstname = data1;
+    this.size = data2;
+    this.ecole = "EAFC FLERON";
+    this.disBonjour = function() {
+        return "bonjour! je suis " + this.firstname;
+    };
+}
+
+
+const Etudiant1 = new Etudiant ("Benjamin", 134);
+const Etudiant2 =  new Etudiant ("Claudia", 164);
+
+
+console.log(Etudiant1.disBonjour());
+
+</script>
